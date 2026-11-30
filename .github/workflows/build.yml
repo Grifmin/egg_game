@@ -3,9 +3,6 @@
 # plus, that is significantly more trust worthy (imo)
 
 # .github/workflows/build.yml
-name: Build
-
-# .github/workflows/build.yml
 name: Build Userscript
 
 on:
