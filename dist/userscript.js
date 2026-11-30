@@ -3,7 +3,7 @@
 // @namespace       Grifmin-GTweaks-V2
 // @match           *://*shellshock.io/*
 // @run-at          document-start
-// @version         1.11.2026
+// @version         11.30.2026
 // @author          Grifmin
 // @description     A work in progress. (if you get this somehow, just know its not complete)
 // @updateURL       https://raw.githubusercontent.com/Grifmin/egg_game/refs/heads/master/dist/userscript.js
